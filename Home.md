@@ -16,3 +16,19 @@
 3. Project -> Preferences -> Build -> ARM Linker -> File Search Path
 4. em include library file or command file as input 
    - Adicionar "${TIVAWARE}/driverlib/ccs/Debug/driverlib.lib"
+
+#### Interrupções ####
+Verificar que no arquivo tm4c123gh6pm_startup_ccs.c devem ser adicionadas as linhas
+
+``` c
+//*****************************************************************************
+//
+// External declarations for the interrupt handlers used by the application.
+//
+//*****************************************************************************
+// To be added by user
+extern void xPortPendSVHandler(void);
+extern void vPortSVCHandler(void);
+extern void xPortSysTickHandler(void);
+```
+sendo ```vPortSVCHandler``` utilizada no ```SVCall handler```, ```xPortPendSVHandler``` para o ```PendSV handler``` e o ```xPortSysTickHandler``` no  The ```SysTick handler```
