@@ -1,3 +1,4 @@
 - <a href="https://e2e.ti.com/support/microcontrollers/tiva_arm/f/908/t/284566">Using PF0 and PD7</a>
 - <a href="https://jj09.net/freertos-jump-start/">FreeRTOS Jumpstart</a>
 - <a href="http://socialledge.com/sjsu/index.php/FreeRTOS_Tutorial#Semaphores">Semaphores</a>
+- <a href="https://forum.43oh.com/topic/7170-using-harware-qei-on-tiva-launchpad/">
